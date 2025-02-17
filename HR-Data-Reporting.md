@@ -6,10 +6,20 @@ To start, I leveraged drawSQL to design an Entity-Relationship Diagram (ERD), us
 
 Using SQL, I built a relational database and executed advanced queries to analyze demographic factors like gender distribution and salary breakdown. After constructing the database in SQLite, I developed and executed queries to provide insights and answer key HR-related questions.
 
+Employee SQL Queries [LINK](https://github.com/michellejornov/HR-Portfolio/blob/main/employees.sql%201.txt)
+
+Employee Exit SQL Queries [LINK](https://github.com/michellejornov/HR-Portfolio/blob/main/exit.sql)
+
+Positions SQL Quries[LINK](https://github.com/michellejornov/HR-Portfolio/blob/main/Positions.sql)
+
 Additionally, I employed Tableau for in-depth analysis and visualization, creating a detailed report that provides valuable insights into workforce composition across various levels and departments.
+
 Gender Distribution [LINK](https://public.tableau.com/app/profile/mich.shell/viz/Dashboard2-Gender/Dashboard4)
+
 Employee by Department/ Salary level [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HRData-Dashboard1/Dashboard1)
+
 Employee Departure 2024 [LINK](https://public.tableau.com/app/profile/mich.shell/viz/SumofEmployeesWholeft/Dashboard2)
+
 Sum of Hires 2024[LINK](https://public.tableau.com/app/profile/mich.shell/viz/HRData-4/Dashboard3)
 
 ## Business Value
