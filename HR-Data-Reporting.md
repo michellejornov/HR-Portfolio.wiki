@@ -2,7 +2,8 @@
 This project analyzes the company's workforce data to provide actionable insights that will drive business decision-making and support strategic planning. By examining key metrics such as employee demographics, turnover rates, compensation structures, and job tenure, I aim to help the company better understand its current workforce composition and identify areas for improvement in retention, diversity, and resource allocation. The findings will also inform future hiring and compensation strategies, ensuring the company is better equipped to align its workforce with business objectives.
 
 ### Approach
-To start, I leveraged drawSQL to design an Entity-Relationship Diagram (ERD), using the employee table as the central entity and linking it to the exit interview, department, and position tables. I carefully identified primary keys and the relational columns between these tables, ensuring a clear and efficient structure for data analysis and reporting.
+To start, I leveraged drawSQL to design an Entity-Relationship Diagram (ERD), using the employee table as the central entity and linking it to the exit interview, department, and position tables. I carefully identified primary keys and the relational columns between these tables, ensuring a clear and efficient structure for data analysis and reporting. 
+
 
 
 Using SQL, I built a relational database and executed advanced queries to analyze demographic factors like gender distribution and salary breakdown. After constructing the database in SQLite, I developed and executed queries to provide insights and answer key HR-related questions.
