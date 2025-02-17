@@ -1,8 +1,3 @@
-
-
-### _Michelle Jornov_
-
-
 ## Task
 This project analyzes the company's workforce data to provide actionable insights that will drive business decision-making and support strategic planning. By examining key metrics such as employee demographics, turnover rates, compensation structures, and job tenure, I aim to help the company better understand its current workforce composition and identify areas for improvement in retention, diversity, and resource allocation. The findings will also inform future hiring and compensation strategies, ensuring the company is better equipped to align its workforce with business objectives.
 
