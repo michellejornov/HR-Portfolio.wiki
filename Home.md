@@ -1,0 +1,19 @@
+# HR Data Reporting 
+
+### _Michelle Jornov_
+
+
+## Task
+This project analyzes the company's workforce data to provide actionable insights that will drive business decision-making and support strategic planning. By examining key metrics such as employee demographics, turnover rates, compensation structures, and job tenure, I aim to help the company better understand its current workforce composition and identify areas for improvement in retention, diversity, and resource allocation. The findings will also inform future hiring and compensation strategies, ensuring the company is better equipped to align its workforce with business objectives.
+
+## Approach
+To start, I leveraged drawSQL to design an Entity-Relationship Diagram (ERD), using the employee table as the central entity and linking it to the exit interview, department, and position tables. I carefully identified primary keys and the relational columns between these tables, ensuring a clear and efficient structure for data analysis and reporting.
+
+Using SQL, I built a relational database and executed advanced queries to analyze demographic factors like gender distribution and salary breakdown. After constructing the database in SQLite, I developed and executed queries to provide insights and answer key HR-related questions.
+
+Additionally, I employed Tableau for in-depth analysis and visualization, creating a detailed report that provides valuable insights into workforce composition across various levels and departments.
+
+… repeat deliverables as many times as needed
+
+## Business Value
+I successfully completed the task by thoroughly analyzing the company's workforce data, leveraging key metrics such as employee demographics, turnover rates, and salary distributions. I created clear, actionable insights through queries and visualizations that highlight trends, such as employee retention, diversity, and compensation across different locations and departments. Business users will be able to use these deliverables to make informed decisions regarding hiring, retention strategies, and resource allocation. The insights can also be used to improve workforce planning, address potential gaps in employee satisfaction, and optimize compensation structures, ultimately supporting the company's long-term growth and success.
