@@ -8,7 +8,5 @@ Using SQL, I built a relational database and executed advanced queries to analyz
 
 Additionally, I employed Tableau for in-depth analysis and visualization, creating a detailed report that provides valuable insights into workforce composition across various levels and departments.
 
-… repeat deliverables as many times as needed
-
 ## Business Value
 I successfully completed the task by thoroughly analyzing the company's workforce data, leveraging key metrics such as employee demographics, turnover rates, and salary distributions. I created clear, actionable insights through queries and visualizations that highlight trends, such as employee retention, diversity, and compensation across different locations and departments. Business users will be able to use these deliverables to make informed decisions regarding hiring, retention strategies, and resource allocation. The insights can also be used to improve workforce planning, address potential gaps in employee satisfaction, and optimize compensation structures, ultimately supporting the company's long-term growth and success.
