@@ -11,7 +11,7 @@ Employee SQL Queries [LINK](https://github.com/michellejornov/HR-Portfolio/blob/
 
 Employee Exit SQL Queries [LINK](https://github.com/michellejornov/HR-Portfolio/blob/main/exit.sql)
 
-Positions SQL Quries[LINK](https://github.com/michellejornov/HR-Portfolio/blob/main/Positions.sql)
+Positions SQL Queries [LINK](https://github.com/michellejornov/HR-Portfolio/blob/main/Positions.sql)
 
 Additionally, I employed Tableau for in-depth analysis and visualization, creating a detailed report that provides valuable insights into workforce composition across various levels and departments.
 
@@ -21,7 +21,7 @@ Employee by Department/ Salary level [LINK](https://public.tableau.com/app/profi
 
 Employee Departure 2024 [LINK](https://public.tableau.com/app/profile/mich.shell/viz/SumofEmployeesWholeft/Dashboard2)
 
-Sum of Hires 2024[LINK](https://public.tableau.com/app/profile/mich.shell/viz/HRData-4/Dashboard3)
+Sum of Hires 2024 [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HRData-4/Dashboard3)
 
 ## Business Value
 I successfully completed the task by thoroughly analyzing the company's workforce data, leveraging key metrics such as employee demographics, turnover rates, and salary distributions. I created clear, actionable insights through queries and visualizations that highlight trends, such as employee retention, diversity, and compensation across different locations and departments. Business users will be able to use these deliverables to make informed decisions regarding hiring, retention strategies, and resource allocation. The insights can also be used to improve workforce planning, address potential gaps in employee satisfaction, and optimize compensation structures, ultimately supporting the company's long-term growth and success.
