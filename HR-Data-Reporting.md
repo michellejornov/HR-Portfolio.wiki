@@ -19,7 +19,7 @@ Positions SQL Queries [LINK](https://github.com/michellejornov/HR-Portfolio/blob
 
 Additionally, I employed Tableau for in-depth analysis and visualization, creating a detailed report that provides valuable insights into workforce composition across various levels and departments.
 
-Gender Distribution [LINK](https://public.tableau.com/app/profile/mich.shell/viz/GenderDistribution_17402645451650/GenderDashboard?publish=yes)
+Gender Distribution [LINK](https://public.tableau.com/app/profile/mich.shell/viz/GenderDistributions/GenderDashboard?publish=yes)
 
 Employee Segmentation [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HREmployeeSegmentation/EmpoyeeSegmentation?publish=yes)
 
