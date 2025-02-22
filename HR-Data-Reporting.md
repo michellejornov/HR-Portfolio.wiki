@@ -21,7 +21,7 @@ Additionally, I employed Tableau for in-depth analysis and visualization, creati
 
 Gender Distribution [LINK](https://public.tableau.com/app/profile/mich.shell/viz/Dashboard2-Gender/Dashboard4)
 
-Employee by Department/ Salary level [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HRData-Dashboard1/Dashboard1)
+Employee by Department/ Salary level [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HREmployeeSegmentation/EmpoyeeSegmentation?publish=yes)
 
 Employee Departure 2024 [LINK](https://public.tableau.com/app/profile/mich.shell/viz/SumofEmployeesWholeft/Dashboard2)
 
