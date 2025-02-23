@@ -23,7 +23,7 @@ Gender Distribution [LINK](https://public.tableau.com/app/profile/mich.shell/viz
 
 Employee Segmentation [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HREmployeeSegmentation/EmpoyeeSegmentation?publish=yes)
 
-Employee Departure 2024 [LINK](https://public.tableau.com/app/profile/mich.shell/viz/SumofEmployeesWholeft/Dashboard2)
+Employee Turnover 2024 [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HREmployeeTurnover2024_/EmployeeTurnover?publish=yes)
 
 Sum of Hires 2024 [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HRData-4/Dashboard3)
 
