@@ -25,7 +25,7 @@ Employee Segmentation [LINK](https://public.tableau.com/app/profile/mich.shell/v
 
 Employee Turnover 2024 [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HREmployeeTurnover2024___/EmployeeTurnover?publish=yes)
 
-Sum of Hires 2024 [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HRData-4/Dashboard3)
+Monthly Hiring Trend 2024 [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HRMonthlyHiringTrendsfor2024___/HiringTrends?publish=yes)
 
 ## Business Value
 I successfully completed the task by thoroughly analyzing the company's workforce data, leveraging key metrics such as employee demographics, turnover rates, and salary distributions. I created clear, actionable insights through queries and visualizations that highlight trends, such as employee retention, diversity, and compensation across different locations and departments. Business users will be able to use these deliverables to make informed decisions regarding hiring, retention strategies, and resource allocation. The insights can also be used to improve workforce planning, address potential gaps in employee satisfaction, and optimize compensation structures, ultimately supporting the company's long-term growth and success.
