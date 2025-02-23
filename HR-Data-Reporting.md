@@ -21,7 +21,7 @@ Additionally, I employed Tableau for in-depth analysis and visualization, creati
 
 Gender Distribution [LINK](https://public.tableau.com/app/profile/mich.shell/viz/GenderDistributions/GenderDashboard?publish=yes)
 
-Employee Segmentation [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HREmployeeSegmentation/EmpoyeeSegmentation?publish=yes)
+Team Composition [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HREmployeeDistribution___/EmployeeDistribution?publish=yes)
 
 Employee Turnover 2024 [LINK](https://public.tableau.com/app/profile/mich.shell/viz/HREmployeeTurnover2024___/EmployeeTurnover?publish=yes)
 
